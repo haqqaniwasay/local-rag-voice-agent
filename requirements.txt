@@ -1,0 +1,9 @@
+fastrtc[stt]>=0.0.19
+kokoro-onnx>=0.4.7
+loguru>=0.7.3
+ollama>=0.4.7
+langchain-chroma>=0.1.2
+langchain-community>=0.2.11
+langchain-text-splitters>=0.2.2
+beautifulsoup4>=4.12.3
+requests>=2.32.3
